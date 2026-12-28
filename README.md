@@ -1,5 +1,10 @@
 # review-md
 
+[![Latest release](https://img.shields.io/github/v/release/omars-lab/review-md?color=7c3aed)](https://github.com/omars-lab/review-md/releases)
+[![Obsidian 1.5 or later](https://img.shields.io/badge/Obsidian-1.5%2B-7c3aed?logo=obsidian&logoColor=white)](#quick-start)
+[![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-7c3aed?logo=claude&logoColor=white)](#claude-code-plugin)
+[![License: MIT](https://img.shields.io/badge/license-MIT-7c3aed)](LICENSE)
+
 **Review any Markdown file the way you review code — but on the _rendered_ page.**
 Click any element in a rendered Obsidian doc — a phrase, a heading, an image, even a
 node or edge inside a Mermaid diagram — and drop a comment. Each comment is its own
@@ -404,4 +409,4 @@ via `scripts/capture-media.mjs` (both a command-driven *manual* path and an
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
